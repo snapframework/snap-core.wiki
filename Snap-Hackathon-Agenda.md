@@ -10,7 +10,7 @@
 * Port snap-website to 0.4
   - Eliminate code now provided by extensions
   - Convert other appropriate functionality into extensions
-  - Make any changes necessary for xmlhtml
+  - Make any changes necessary for xmlhtml _should be done; I already committed changes for snap-website to build and run with new heist --cdsmithus_ 
 * Update tutorials and other documentation
 * New benchmarks?
   - Improve benchmarking infrastructure for future ease/automation
