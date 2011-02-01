@@ -4,6 +4,7 @@
 * go through issue queue and deal with low-hanging fruit
 * Finish file uploads (mostly gcollins)
 * Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)
+  - (_Heist was done some time ago.  mightybyte and I both, IIRC, have versions for Snap.  --cdsmithus_)
 * Publish official release of snap-auth (ozataman and others)
   - _perhaps we should hold off on this until we finalize extensions changes? --gdc_
 * Finish up digestive functors work on listInput and other snap-related infrastructure.
