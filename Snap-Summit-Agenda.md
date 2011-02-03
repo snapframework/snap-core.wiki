@@ -18,6 +18,7 @@
 * New benchmarks?
   - Improve benchmarking infrastructure for future ease/automation
   - Might want to have tests catch performance regression
+* Check for coding style compliance
 
 ### Improve Snap Roadmap
 
