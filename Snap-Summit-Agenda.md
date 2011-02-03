@@ -1,7 +1,9 @@
 ### Release 0.4
 
-* get test coverage back up to where it should be
-* go through issue queue and deal with low-hanging fruit
+* Get test coverage back up to where it should be
+  - Black box server testing in particular
+  - In particular the most recent cookie bug should have been caught by test cases
+* Go through issue queue and deal with low-hanging fruit
 * Finish file uploads (mostly gcollins)
 * Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)
   - (_Heist was done some time ago.  mightybyte and I both, IIRC, have versions for Snap.  --cdsmithus_)
@@ -15,6 +17,7 @@
 * Update tutorials and other documentation
 * New benchmarks?
   - Improve benchmarking infrastructure for future ease/automation
+  - Might want to have tests catch performance regression
 
 ### Improve Snap Roadmap
 
