@@ -15,6 +15,7 @@
   - Convert other appropriate functionality into extensions
   - Make any changes necessary for xmlhtml (_should be done; I already committed changes for snap-website to build and run with new heist --cdsmithus_)
 * Update tutorials and other documentation
+  - Docs for Snap.Http.Server.Config (in snap-server) are out of date.  Specifically references to setPort.  Maybe we should bring setPort back, since it's one of the most common use cases.
 * New benchmarks?
   - Improve benchmarking infrastructure for future ease/automation
   - Might want to have tests catch performance regression
