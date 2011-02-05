@@ -19,8 +19,8 @@
   - Improve benchmarking infrastructure for future ease/automation
   - Might want to have tests catch performance regression
 * Check for coding style compliance
-* ~Re-examine relationship between Snap.Heist and Snap.Extension.Heist~
-* ~Squash all warnings~
+* <strike>Re-examine relationship between Snap.Heist and Snap.Extension.Heist</strike>
+* <strike>Squash all warnings</strike>
 
 ### Improve Snap Roadmap
 
