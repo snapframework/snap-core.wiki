@@ -22,6 +22,7 @@
 * Check for coding style compliance
 * Re-examine relationship between Snap.Heist and Snap.Extension.Heist
   - I was just trying to use this and it struck me as unintuitive.  I think it should either be reorganized or documented better.
+* Squash all warnings
 
 ### Improve Snap Roadmap
 
