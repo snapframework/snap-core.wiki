@@ -5,7 +5,7 @@
   - In particular the most recent cookie bug should have been caught by test cases
 * Go through issue queue and deal with low-hanging fruit
 * Finish file uploads (mostly gcollins)
-* ~~Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)~~
+* <strike>Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)</strike>
 * Publish official release of snap-auth (ozataman and others)
   - _perhaps we should hold off on this until we finalize extensions changes? --gdc_
 * Finish up digestive functors work on listInput and other snap-related infrastructure.
