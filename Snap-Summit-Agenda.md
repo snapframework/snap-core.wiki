@@ -5,8 +5,7 @@
   - In particular the most recent cookie bug should have been caught by test cases
 * Go through issue queue and deal with low-hanging fruit
 * Finish file uploads (mostly gcollins)
-* Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)
-  - (_Heist was done some time ago.  mightybyte and I both, IIRC, have versions for Snap.  --cdsmithus_)
+* ~Merge xmlhtml code into Heist, snap, etc (mostly mightybyte)~
 * Publish official release of snap-auth (ozataman and others)
   - _perhaps we should hold off on this until we finalize extensions changes? --gdc_
 * Finish up digestive functors work on listInput and other snap-related infrastructure.
@@ -20,9 +19,8 @@
   - Improve benchmarking infrastructure for future ease/automation
   - Might want to have tests catch performance regression
 * Check for coding style compliance
-* Re-examine relationship between Snap.Heist and Snap.Extension.Heist
-  - I was just trying to use this and it struck me as unintuitive.  I think it should either be reorganized or documented better.
-* Squash all warnings
+* ~Re-examine relationship between Snap.Heist and Snap.Extension.Heist~
+* ~Squash all warnings~
 
 ### Improve Snap Roadmap
 
