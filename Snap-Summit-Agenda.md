@@ -14,7 +14,7 @@
   - Convert other appropriate functionality into extensions
   - Make any changes necessary for xmlhtml (_should be done; I already committed changes for snap-website to build and run with new heist --cdsmithus_)
 * Update tutorials and other documentation
-* Check for coding style compliance
+* <strike>Check for coding style compliance</strike>
 * <strike>Re-examine relationship between Snap.Heist and Snap.Extension.Heist</strike>
 * <strike>Squash all warnings</strike>
 
